@@ -1,0 +1,30 @@
+{
+  "name": "server-management-worker",
+  "version": "1.0.0",
+  "description": "Worker server for executing and managing processes",
+  "main": "worker.js",
+  "scripts": {
+    "start": "node worker.js",
+    "dev": "nodemon worker.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "process-manager",
+    "worker",
+    "server-management"
+  ],
+  "author": "Server Management Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "systeminformation": "^5.21.14",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,200 @@
+/* =========================================================
+   HACKER THEME v2.1 – Neon Crimson × Violet (Clean Edition)
+   ========================================================= */
+
+/* ---------- ROOT COLORS ---------- */
+:root {
+    --bg-main: #050505;
+    --bg-panel: #0d0d0d;
+    --bg-panel-soft: #121212;
+
+    --neon-crimson: #b11226;
+    --neon-violet: #8a2be2;
+
+    --text-main: #e6e6e6;
+    --text-muted: #9a9a9a;
+
+    --error: #ff3355;
+    --warning: #ffaa00;
+}
+
+/* ---------- BASE ---------- */
+.hacker-theme {
+    background: var(--bg-main);
+    color: var(--text-main);
+    font-family: "Courier New", Consolas, monospace;
+    min-height: 100vh;
+}
+
+/* ---------- TEXT ---------- */
+.terminal-text {
+    color: var(--neon-crimson);
+    text-shadow: 0 0 6px rgba(177, 18, 38, 0.6);
+}
+
+.glow-text {
+    color: var(--neon-crimson);
+    text-shadow:
+        0 0 8px rgba(177, 18, 38, 0.8),
+        0 0 18px rgba(177, 18, 38, 0.5);
+}
+
+.violet-glow {
+    color: var(--neon-violet);
+    text-shadow:
+        0 0 8px rgba(138, 43, 226, 0.7),
+        0 0 18px rgba(138, 43, 226, 0.4);
+}
+
+.white-text {
+    color: var(--text-main);
+}
+
+/* ---------- PANELS ---------- */
+.terminal-bg {
+    /* background: var(--bg-panel); */
+    border: 1px solid var(--neon-crimson);
+}
+
+.terminal-bg-violet {
+    background: var(--bg-panel);
+    border: 1px solid var(--neon-violet);
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-terminal {
+    background: transparent;
+    color: var(--neon-crimson) !important;
+    border: 1px solid var(--neon-crimson) !important;
+    border-radius: 0;
+    transition: all .25s ease;
+}
+
+.btn-terminal:hover {
+    background: var(--neon-crimson);
+    color: #000 !important;
+    box-shadow: 0 0 15px rgba(177, 18, 38, 0.7);
+}
+
+.btn-terminal-violet {
+    background: transparent;
+    color: var(--neon-violet) !important;
+    border: 1px solid var(--neon-violet) !important;
+}
+
+.btn-terminal-violet:hover {
+    background: var(--neon-violet);
+    color: #000 !important;
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.7);
+}
+
+/* ---------- STATUS ---------- */
+.status-running {
+    color: var(--neon-crimson);
+    animation: blink 1s infinite;
+}
+
+.status-stopped { color: var(--error); }
+.status-pending { color: var(--warning); }
+
+@keyframes blink {
+    50% { opacity: .4; }
+}
+
+/* ---------- CARDS ---------- */
+.stats-card {
+    /* background: linear-gradient(135deg, #080808, #111); */
+    border: 1px solid var(--neon-crimson);
+    transition: .3s;
+}
+
+.stats-card:hover {
+    box-shadow: 0 0 20px rgba(177, 18, 38, 0.35);
+}
+
+.stats-card-violet {
+    border-color: var(--neon-violet);
+}
+
+.stats-card-violet:hover {
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.35);
+}
+
+/* ---------- TABLE ---------- */
+.terminal-table {
+    background: transparent;
+    color: var(--text-main);
+}
+
+.terminal-table thead th {
+    background: var(--bg-panel-soft);
+    color: var(--neon-crimson);
+    border-bottom: 1px solid var(--neon-crimson);
+}
+
+.terminal-table tbody td {
+    border-bottom: 1px solid #222;
+}
+
+.terminal-table tbody tr:hover td {
+    background: rgba(177, 18, 38, 0.08);
+}
+
+/* ---------- INPUTS ---------- */
+.terminal-input {
+    background: #000;
+    color: var(--neon-crimson);
+    border: 1px solid var(--neon-crimson);
+}
+
+.terminal-input:focus {
+    box-shadow: 0 0 12px rgba(177, 18, 38, 0.6);
+    outline: none;
+}
+
+.terminal-input-violet {
+    border-color: var(--neon-violet);
+    color: var(--neon-violet);
+}
+
+.terminal-input-violet:focus {
+    box-shadow: 0 0 12px rgba(138, 43, 226, 0.6);
+}
+
+/* ---------- LOGS ---------- */
+.logs-container {
+    background: #000;
+    border: 1px solid var(--neon-crimson);
+    font-size: 12px;
+}
+
+.log-entry.stdout { color: var(--neon-crimson); }
+.log-entry.stderr { color: var(--error); }
+.log-entry.system { color: var(--neon-violet); }
+
+/* ---------- MODAL ---------- */
+.hacker-modal .ant-modal-content {
+    background: var(--bg-panel);
+    border: 1px solid var(--neon-crimson);
+}
+
+.hacker-modal .ant-modal-title {
+    color: var(--neon-crimson);
+}
+
+/* ---------- SCROLLBAR ---------- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--neon-crimson);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--neon-violet);
+}

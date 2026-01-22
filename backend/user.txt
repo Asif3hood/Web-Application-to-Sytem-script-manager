@@ -1,0 +1,14 @@
+User details:
+Username: admin
+Password (plain): admin123
+Password (hashed): $2a$10$1xRvlt2mrRTxCzLhlfzqTeTIc7Jqj3ncKaEmwlyNXLlIXmYsIyCvq
+
+Add this to your users array in server.js:
+
+        {
+            id: 1,
+            username: 'admin',
+            password: '$2a$10$1xRvlt2mrRTxCzLhlfzqTeTIc7Jqj3ncKaEmwlyNXLlIXmYsIyCvq',
+            role: 'admin',
+            email: 'admin@server.com'
+        }
